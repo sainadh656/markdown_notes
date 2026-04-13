@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 20%;
+  background: #f4f4f4;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+
+.dark {
+  background: rgb(79, 79, 79);
+  color: #ffffff;
+}

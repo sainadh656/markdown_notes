@@ -1,0 +1,11 @@
+.preview {
+  width: 40%;
+  padding: 10px;
+  background: #fafafa;
+  overflow-y: auto;
+  white-space: pre-wrap;
+}
+.dark .preview{
+    background-color: black;
+    color: white;
+}

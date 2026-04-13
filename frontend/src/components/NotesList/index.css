@@ -1,0 +1,55 @@
+.note-item {
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+.addnotesbtn{
+    background-color: rgba(30, 30, 230, 0.963);
+    color: white;
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+}
+.heading{
+    color: black;
+    font-weight: bold;
+}
+.dark .heading {
+  color: #ffffff;
+}
+.deletebtn{
+    color: white;
+    background-color: red;
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+.editsbtn{
+    color: white;
+    background-color: rgb(17, 170, 201);
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+.list-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.toggle-btn {
+  padding: 8px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #111;
+  color: white;
+  cursor: pointer;
+  width: 100%;
+}
+.dark {
+  background: #020617;
+  color: #e2e8f0;
+}

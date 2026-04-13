@@ -1,0 +1,41 @@
+
+.editor {
+  width: 40%;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+.dark .editor{
+    background-color: rgb(44, 44, 44);
+}
+.editbtn-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.editor input {
+  padding: 10px;
+  margin-bottom: 10px;
+}
+.dark input {
+    background-color: black;
+    color: white;
+}
+.editor textarea {
+  flex: 1;
+  padding: 10px;
+}
+.dark textarea {
+    background-color: black;
+    color: white;
+}
+.editbtn{
+    background-color: rgb(29, 29, 240);
+    margin-top: 5px;
+    padding: 10px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    width: 20%;
+}
